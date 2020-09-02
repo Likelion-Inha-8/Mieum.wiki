@@ -41,6 +41,6 @@
 
 
 
-+ 1주차 개발일지 :  
++ [1주차 개발일지](https://github.com/Likelion-Inha-8/Mieum/issues/5)  
 
-+ 2주차 개발일지 :
++ [2주차 개발일지](https://github.com/Likelion-Inha-8/Mieum/issues/6)
