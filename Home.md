@@ -33,7 +33,6 @@
 
 - [ ] 아직 정해진 사항이 없습니다
 
-
 <br/>
 
 
@@ -44,3 +43,8 @@
 + [1주차 개발일지-1](https://github.com/Likelion-Inha-8/Mieum/issues/5)  
 
 + [1주차 개발일지-2](https://github.com/Likelion-Inha-8/Mieum/issues/6)
+
+<br/>
+
+## 5. [레퍼런스](https://github.com/Likelion-Inha-8/Mieum/wiki/Reference)
+
