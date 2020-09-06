@@ -16,3 +16,6 @@
   + https://github.com/lincolnloop/python-qrcode
   + http://www.acronet.kr/?document_srl=24987
 
++ 네이버 개발자도구 :  
+  + https://developers.naver.com/apps/#/myapps/d9kA9Z7U2fkTHPPTpToG/
+
