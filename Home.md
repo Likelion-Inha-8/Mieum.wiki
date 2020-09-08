@@ -55,5 +55,5 @@
 
 ## 6. FlowChart
 
-![image-20200908230407530](C:\Users\김세연\AppData\Roaming\Typora\typora-user-images\image-20200908230407530.png)
+![image-20200908230407530](https://github.com/Likelion-Inha-8/Mieum/blob/master/FlowChart_09_08.png)
 
