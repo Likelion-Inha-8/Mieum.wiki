@@ -49,11 +49,11 @@
 
 <br/>
 
-## 5. [레퍼런스](https://github.com/Likelion-Inha-8/Mieum/wiki/Reference)
+## 5. FlowChart
+
+![image-20200908230407530](https://github.com/Likelion-Inha-8/Mieum/blob/master/FlowChart_09_08.png)
 
 <br/>
 
-## 6. FlowChart
-
-![image-20200908230407530](https://github.com/Likelion-Inha-8/Mieum/blob/master/FlowChart_09_08.png)
+## 6. [레퍼런스](https://github.com/Likelion-Inha-8/Mieum/wiki/Reference)
 
