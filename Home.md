@@ -31,9 +31,9 @@
 
 ## 3. 해야해야할 것
 
-- [ ] UI 첫 페이지 작성(~9/9)
-- [ ] models.py 작성 및 Master 브랜치 배포(~9/9)
-- [ ] FlowChart 생성 및 Github 배포(~9/9)
+- [x] UI 첫 페이지 작성(~9/9)
+- [x] models.py 작성 및 Master 브랜치 배포(~9/9)
+- [x] FlowChart 생성 및 Github 배포(~9/9)
 - [ ] QR Code 생성 및 URL 링크 연동(~9/13)
 
 <br/>
@@ -50,3 +50,10 @@
 <br/>
 
 ## 5. [레퍼런스](https://github.com/Likelion-Inha-8/Mieum/wiki/Reference)
+
+<br/>
+
+## 6. FlowChart
+
+![image-20200908230407530](C:\Users\김세연\AppData\Roaming\Typora\typora-user-images\image-20200908230407530.png)
+
