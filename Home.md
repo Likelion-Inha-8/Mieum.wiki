@@ -46,6 +46,7 @@
 + [1주차 개발일지-1](https://github.com/Likelion-Inha-8/Mieum/issues/5)  
 + [1주차 개발일지-2](https://github.com/Likelion-Inha-8/Mieum/issues/6)
 + [2주차 개발일지-1](https://github.com/Likelion-Inha-8/Mieum/issues/8)
++ [2주차 개발일지-2](https://github.com/Likelion-Inha-8/Mieum/issues/13)
 
 <br/>
 
@@ -56,4 +57,3 @@
 <br/>
 
 ## 6. [레퍼런스](https://github.com/Likelion-Inha-8/Mieum/wiki/Reference)
-
