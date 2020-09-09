@@ -22,3 +22,6 @@
 + Media File 관련 :  
 
   + https://wayhome25.github.io/django/2017/05/10/media-file/
+
++ Git 사용 관련 :
+  + https://parksb.github.io/article/28.html
